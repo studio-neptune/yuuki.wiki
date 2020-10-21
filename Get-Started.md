@@ -6,10 +6,10 @@ You may receive `warning`, `request`, `ban`, even `legal action` from LINE Corpo
 
 Anyway, welcome to join us. Let's improving the Internet experience for public!
 
-## Star Yuuki BOT
+## History
 
 [Star Yuuki BOT](https://line.starinc.xyz/star-yuuki-bot/) was a commerce service in the past, end in 2017.
 
 Since 2018, the source code has been released on [GitHub](https://github.com/star-inc/star_yuuki_bot) as an OSS.
 
-2019, the software was rewritten base on `[NightCrazy](https://www.facebook.com/star.nightcrazy/)` programming structure and improving its performance.
+2019, the software was rewritten base on [`NightCrazy`](https://www.facebook.com/star.nightcrazy/) programming structure and improving its performance.
