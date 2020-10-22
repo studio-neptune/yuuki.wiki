@@ -1,3 +1,7 @@
++ Copy `config.yaml` from `config.sample.yaml`
+
++ Configure your settings and environment in `config.yaml`
+
 ```yaml
 # Sample Config File for star_yuuki_bot
 # Please replace setting options from `libs/config.py`
