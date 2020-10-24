@@ -2,7 +2,7 @@
 >
 > Due to protect the talk service of LINE, the software **never** provides any login method, for raising the development threshold.
 >
-> If you are the developer, we hope you have the sincere spirit only for improving the Internet, and respect for their hard. :pray: 
+> If you are the developer, we hope you have the sincere spirit only, for improving the Internet, and respect for their hard. :pray: 
 
 ## Preparing
 
