@@ -98,7 +98,7 @@ That is the way to config the software correctly without any programming modific
 
 There are the required config for connecting LINE server, that you should collect them by yourself.
 
-As the part [`Yuuki`](#Yuuki) did, overriding settings as needing.
+As the guide part [`Yuuki`](#Yuuki) did, overriding settings as needing.
 
 ## Next
 
