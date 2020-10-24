@@ -37,3 +37,9 @@ LINE:
     X-Line-Access: LINE_Application_AccessKey
     User-Agent: LINE_Application_User-Agent
 ```
+
+Please make sure all of information above are filled correctly.
+
+## Next
+
+If you are ready, let's [run it up](https://github.com/star-inc/star_yuuki_bot/wiki/Execute-and-Maintain)!
