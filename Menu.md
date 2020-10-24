@@ -1,10 +1,11 @@
-[Get Started](https://github.com/star-inc/star_yuuki_bot/wiki/Get-Started)
+> Are you new from here? ✋ 
+>
+> Please read all of [Get Started](https://github.com/star-inc/star_yuuki_bot/wiki/Get-Started) first. 🙏 
 
-[Configure](https://github.com/star-inc/star_yuuki_bot/wiki/Configure)
++ [Configure](https://github.com/star-inc/star_yuuki_bot/wiki/Configure)
 
-[Execute and Maintain](https://github.com/star-inc/star_yuuki_bot/wiki/Execute-and-Maintain)
++ [Execute and Maintain](https://github.com/star-inc/star_yuuki_bot/wiki/Execute-and-Maintain)
 
-[Setup Environment](https://github.com/star-inc/star_yuuki_bot/wiki/Setup-Environment)
++ [Setup Environment](https://github.com/star-inc/star_yuuki_bot/wiki/Setup-Environment)
 
-[Technical Information](https://github.com/star-inc/star_yuuki_bot/wiki/Technical-Information)
-
++ [Technical Information](https://github.com/star-inc/star_yuuki_bot/wiki/Technical-Information)
