@@ -20,7 +20,7 @@ Before beginning, you should read all of the [Technical Information](https://git
 
 Generally, the software is compatible with the latest version of `Python 3` on any `Unix-like` system.
 
-If you're suffering anything strange, Yuuki `v6.3` is designed by `Python 3.7`, please install it instead and checking your runtime environment sure.
+If you're suffering anything strange, Yuuki `v6.5` is designed by `Python 3.7`, please install it instead and checking your runtime environment sure.
 
 ### Get Source Code
 
