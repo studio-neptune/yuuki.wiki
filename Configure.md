@@ -96,7 +96,7 @@ That is the way to config the software correctly without any programming modific
 | connectInfo | LINE -> Server |
 | connectHeader | LINE -> Account |
 
-There are the required config for connecting LINE server, that you should collect them by yourself.
+These are the required config for connecting LINE server, that you should collect them by yourself.
 
 As the guide part [`Yuuki`](#Yuuki) did, overriding settings as needing.
 
