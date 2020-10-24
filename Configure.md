@@ -12,7 +12,7 @@
 
 ## Configuring
 
-Star Yuuki BOT never provide any login method for connecting LINE talk service, you need to collect the information required, for continuing.
+Star Yuuki BOT never provides any login method for connecting LINE talk service, you need to collect the information required, for continuing.
 
 ### Sample config file
 
