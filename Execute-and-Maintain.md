@@ -26,7 +26,7 @@ You may do some programming modification, for extending some feature by creating
 
 Please trying to good use of [`git diff`](https://git-scm.com/docs/git-diff) or something similar, for comparing between the new one and the one you edited, marging the best to you production.
 
-The software built-in the feature will check `git` while booting everytime!
+The software built-in a feature, checking the update automatically, will check `git` while booting everytime!
 
 You may turn it off, but doing version control is necessary to a service for ensuring it stability.
 
