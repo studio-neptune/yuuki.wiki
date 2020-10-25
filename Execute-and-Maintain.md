@@ -2,7 +2,7 @@
 >
 > This is the last step for you to execute the software! 👋 
 >
-> After the guide, if you have anything interesting else, welcome to visit [our team blog](https://snb.starinc.xyz) to get more information!
+> After the guide, if you have anything interested else, welcome to visit [our team blog](https://snb.starinc.xyz) to get more information!
 
 ## Install the dependencies
 
@@ -22,7 +22,7 @@ If the configuration have no fault, [Star Yuuki BOT](https://line.starinc.xyz/st
 
 ## Maintain
 
-You may do some programming modification, for extending some feature, creating on your own, but `Star Yuuki BOT` might suffered a major updated.
+You may do some programming modification, for extending some feature by creating on your own, but `Star Yuuki BOT` might suffered a major updated.
 
 Please trying to good use of [`git diff`](https://git-scm.com/docs/git-diff) or something similar, for comparing between the new one and the one you edited, marging the best to you production.
 
@@ -30,6 +30,6 @@ The software built-in the feature will check `git` while booting everytime!
 
 You may turn it off, but doing version control is necessary to a service for ensuring it stability.
 
-Last but not least, DO NOT MAKE THE SOFTWARE AS A `SELF BOT`, it is not acceptable, some features will not work, and may damage your account.
+Last but not least, DO NOT MAKE THE SOFTWARE AS `SELF BOT`, it is not acceptable, some features will not work, and may damage your account.
 
 > Thanks for your using, developing, even contributing!
