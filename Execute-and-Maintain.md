@@ -22,7 +22,7 @@ If the configuration have no fault, [Star Yuuki BOT](https://line.starinc.xyz/st
 
 ## Maintain
 
-You may do some programming modification, for extending some feature by creating on your own, but `Star Yuuki BOT` might suffered a major updated.
+You may do some programming modification, for extending some feature by creating on your own, but `Star Yuuki BOT` while suffering a major updated, it might be annoying for you.
 
 Please trying to good use of [`git diff`](https://git-scm.com/docs/git-diff) or something similar, for comparing between the new one and the one you edited, marging the best to you production.
 
