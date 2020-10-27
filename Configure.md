@@ -96,6 +96,10 @@ That is the way to config the software correctly without any programming modific
 | connectInfo | LINE -> Server |
 | connectHeader | LINE -> Account |
 
+- X-Line-Application: LINE_Application_Identification
+- X-Line-Access: LINE_Application_AccessKey
+- User-Agent: LINE_Application_User-Agent
+
 These are the required config for connecting LINE server, that you should collect them by yourself.
 
 As the guide part [`Yuuki`](#Yuuki) did, overriding settings as needing.
