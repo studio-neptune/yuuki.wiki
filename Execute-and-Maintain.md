@@ -24,7 +24,7 @@ If the configuration have no fault, [Star Yuuki BOT](https://line.starinc.xyz/st
 
 You may do some programming modification, for extending some feature by creating on your own, but `Star Yuuki BOT` while suffering a major updated, it might be making you annoyed.
 
-Please trying to good use of [`git diff`](https://git-scm.com/docs/git-diff) or something similar, for comparing between the new one and the one you edited, marging the best to you production.
+Please trying to good use of [`git diff`](https://git-scm.com/docs/git-diff) or something similar, for comparing between the new one and the one you edited, merging the best snippets to you product.
 
 The software built-in a feature, checking the update automatically, will check `git` while booting everytime!
 
