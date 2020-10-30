@@ -96,9 +96,9 @@ That is the way to config the software correctly without any programming modific
 | connectInfo | LINE -> Server |
 | connectHeader | LINE -> Account |
 
-- X-Line-Application: LINE_Application_Identification
-- X-Line-Access: LINE_Application_AccessKey
-- User-Agent: LINE_Application_User-Agent
+- X-Line-Application: `LINE_Application_Identification` means the Product ID for LINE server to identify the client.
+- X-Line-Access: `LINE_Application_AccessKey` as known as an access token of LINE user.
+- User-Agent: `LINE_Application_User-Agent` is the field to be used as HTTP header to connect LINE server.
 
 These are the required config for connecting LINE server, that you should collect them by yourself.
 
