@@ -9,7 +9,10 @@ To configure the mode for executing, please read [`Configure`](https://github.co
 
 ## Legacy Mode
 
+![Legacy Mode](https://line.starinc.xyz/wp-content/uploads/2020/11/Legacy.png)
+
 The mode takes only one thread for running, and [WebAmin] feature will be shutdown automatically even you turn it on.
 
 ## Advanced Mode
 
+![Advanced Mode](https://line.starinc.xyz/wp-content/uploads/2020/11/Advanced.png)
