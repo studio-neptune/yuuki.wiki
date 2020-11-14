@@ -11,7 +11,7 @@ To configure the mode for executing, please read [`Configure`](https://github.co
 
 ## Legacy Mode
 
-The mode takes only one thread for running, and [WebAmin] feature will be shutdown automatically even you turn it on.
+The mode takes only one thread for running, and [WebAmin](https://github.com/star-inc/star_yuuki_bot#webadmin) feature will be shutdown automatically even you turn it on.
 
 ### Flow Chart
 
