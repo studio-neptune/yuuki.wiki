@@ -1,3 +1,5 @@
+Star Yuuki BOT is the software to deploy an automated management service of group for [LINE](http://line.me) platform via their private API with `Apache Thrift Compact Protocol`.
+
 The new programming structure since the version `v6.5` is based on `NightCrazy`, supporting multiprocessing, and getting flexiable for extending.
 
 There are two modes, choosing the compatible one for your environment.
@@ -9,10 +11,17 @@ To configure the mode for executing, please read [`Configure`](https://github.co
 
 ## Legacy Mode
 
-![Legacy Mode](https://line.starinc.xyz/wp-content/uploads/2020/11/Legacy.png)
-
 The mode takes only one thread for running, and [WebAmin] feature will be shutdown automatically even you turn it on.
 
+### Flow Chart
+
+![Legacy Mode](https://line.starinc.xyz/wp-content/uploads/2020/11/Legacy.png)
+
+
 ## Advanced Mode
+
+This is as known as the multiprocessing support for improving performance, and provides some extra features.
+
+### Flow Chart
 
 ![Advanced Mode](https://line.starinc.xyz/wp-content/uploads/2020/11/Advanced.png)
