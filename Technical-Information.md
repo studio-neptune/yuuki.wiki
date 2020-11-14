@@ -17,10 +17,9 @@ The mode takes only one thread for running, and [WebAmin] feature will be shutdo
 
 ![Legacy Mode](https://line.starinc.xyz/wp-content/uploads/2020/11/Legacy.png)
 
-
 ## Advanced Mode
 
-This is as known as the multiprocessing support for improving performance, and provides some extra features.
+This is used as multiprocessing support for improving performance while computing, and provides some extra features.
 
 ### Flow Chart
 
